@@ -1,6 +1,6 @@
 # Endorse Translate API
 
-## 🧱 Descripción
+## Descripción
 
 **Endorse Translate API** es un microservicio desarrollado con **Node.js**, **TypeScript** y arquitectura **Hexagonal**, que permite recibir información de un endoso (endorsement), procesarla, traducirla o transformarla según la plantilla configurada, y retornar la información procesada.
 
@@ -55,7 +55,7 @@ endorse-translate-api/
 
 ---
 
-## 🚀 Instalación y Ejecución Local
+## Instalación y Ejecución Local
 
 ### 1. Clonar el repositorio
 ```bash
@@ -89,7 +89,7 @@ http://localhost:3000/api/v1/endorse/translate
 
 ---
 
-## 🧩 Endpoint Principal
+## Endpoint Principal
 
 ### POST `/api/v1/endorse/translate`
 
@@ -129,7 +129,7 @@ Recibe los datos de entrada del endoso y devuelve la información traducida o tr
 
 ---
 
-## 🧠 Arquitectura Hexagonal
+## Arquitectura Hexagonal
 
 El proyecto sigue el patrón **Hexagonal (Ports and Adapters)** donde:
 
@@ -140,7 +140,7 @@ El proyecto sigue el patrón **Hexagonal (Ports and Adapters)** donde:
 
 ---
 
-## 🧪 Pruebas
+## Pruebas
 
 Ejecutar las pruebas unitarias con:
 
@@ -150,7 +150,7 @@ npm run test
 
 ---
 
-## 🐳 Despliegue con Docker
+## Despliegue con Docker
 
 ### Crear imagen
 ```bash
@@ -178,10 +178,3 @@ aws ecr get-login-password --region us-east-1 | docker login --username AWS --pa
 docker tag endorse-translate-api:latest <aws_account_id>.dkr.ecr.us-east-1.amazonaws.com/endorse-translate-api:latest
 docker push <aws_account_id>.dkr.ecr.us-east-1.amazonaws.com/endorse-translate-api:latest
 ```
-
----
-
-## Autor
-Desarrollado por **Israel Matías**  
-Arquitectura basada en principios **Clean Architecture + Hexagonal**  
-AWS Ready · TypeScript · Node.js · Docker
